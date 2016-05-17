@@ -3,15 +3,15 @@
 ### Submit answers via email to (abcbelmo@cs.helsinki.fi)
 
 ## Monday 16.6.2016 - variables and if statement, simple arithmetics (Basics of REPL)
-1. Print 'Hello World!'
-2. Create variable called 'Taylor' which has value "Swift" and print it.
-3. Create variables 'a' and 'b' that are integers with any value and print their sum
-4. Create variable called age, and if the age happens to be 18 or over print "You seem like an adult" if not print "You don't seem like an adult"
-5. Create variable called lunch. If it's 'pizza' print out 'Woah! Amazing!' if it's "burger" print "So tasty! Yummy!" and if happens to be something else print "I'm not feeling hungry anymore."
+1. Output'Hello World!'
+2. Create variable called 'Taylor' which has value "Swift" and output it.
+3. Create variables 'a' and 'b' that are integers with any value and output their sum
+4. Create variable called age, and if the age happens to be 18 or over output "You seem like an adult" if not print "You don't seem like an adult"
+5. Create variable called lunch. If it's 'pizza' output 'Woah! Amazing!' if it's "burger" output "So tasty! Yummy!" and if happens to be something else output "I'm not feeling hungry anymore."
 
 ## Wendesday 18.6.2016 - More about variables, For-loop, array and dictionary and Guard
 1. Create variable which value will be nil. Then if the value is nil output its value, else output "Value not set"
-2. Use for loop and create fizzbuzz algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 only output "fizz", if it's divideable by 5 only output "buzz", and if it's divideable by both output the value itself.
+2. Use for loop and create [fizzbuzz](https://en.wikipedia.org/wiki/Fizz_buzz) algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 only output "fizz", if it's divideable by 5 only output "buzz", and if it's divideable by both output the value itself.
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in following way:
 	name of animal : latin name of the animal
