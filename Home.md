@@ -1,5 +1,6 @@
-Welcome to the SwiftPopupCourse!
+# Welcome to the Swift Popup-Course!
 
+### Submit answers via email to (abcbelmo@cs.helsinki.fi)
 
 ## Monday 16.6.2016 - variables and if statement, simple arithmetics (Basics of REPL)
 1. Print 'Hello World!'
@@ -10,13 +11,11 @@ Welcome to the SwiftPopupCourse!
 
 ## Wendesday 18.6.2016 - More about variables, For-loop, array and dictionary and Guard
 1. Create variable which value will be nil. Then if the value is nil output its value, else output "Value not set"
-2. Use for loop and create fizzbuzz algorithm. Iterate through number from 1 to 20, if the value is divideable by 3 only output "fizz", if it's divideable by 5 only output "buzz", and if it's divideable by both output the value itself.
+2. Use for loop and create fizzbuzz algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 only output "fizz", if it's divideable by 5 only output "buzz", and if it's divideable by both output the value itself.
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in following way:
 	name of animal : latin name of the animal
 5. -
-
-Submit answers via email to (abcbelmo@cs.helsinki.fi)
 
 ## Material:
 	Swift website: https://swift.org/
@@ -26,3 +25,13 @@ Submit answers via email to (abcbelmo@cs.helsinki.fi)
 	Learn swift during an hour: https://www.youtube.com/watch?v=6Zf79Ns8_oY
 	REPL: https://developer.apple.com/swift/blog/?id=18
         SANDBOX: https://swiftlang.ng.bluemix.net/#/repl
+
+## About credits
+The more exercises you do, the more credits you get.
+
+* 10 exercises --> 1 credit
+* 20 exercises --> 2 credits
+* 30 exercises --> 3 credits
+
+## About lectures
+Lectures are optional, material will be available in github.
