@@ -18,13 +18,13 @@
 5. -
 
 ## Material:
-	Swift website: https://swift.org/
-	Install swift on ubuntu: https://www.twilio.com/blog/2015/12/getting-started-with-swift-on-linux.html
-	Swift book: https://swift.org/documentation/TheSwiftProgrammingLanguage(Swift2.2).epub
-	Swift guided tour: https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html
-	Learn swift during an hour: https://www.youtube.com/watch?v=6Zf79Ns8_oY
-	REPL: https://developer.apple.com/swift/blog/?id=18
-        SANDBOX: https://swiftlang.ng.bluemix.net/#/repl
+1. [Swift website](https://swift.org/)
+1. [Install swift on ubuntu](https://www.twilio.com/blog/2015/12/getting-started-with-swift-on-linux.html)
+1. [Swift book](https://swift.org/documentation/TheSwiftProgrammingLanguage(Swift2.2).epub)
+1. [Swift guided tour](https://developer.apple.com/library/ios/documentation/Swift/Conceptual/Swift_Programming_Language/GuidedTour.html)
+1. [Learn swift during an hour](https://www.youtube.com/watch?v=6Zf79Ns8_oY)
+1. [REPL](https://developer.apple.com/swift/blog/?id=18)
+1. [SANDBOX](https://swiftlang.ng.bluemix.net/#/repl)
 
 ## About credits
 The more exercises you do, the more credits you get.
