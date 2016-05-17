@@ -15,7 +15,7 @@
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in following way:
 	name of animal : latin name of the animal
-5. -
+5. Use guard statement and create integer variable ensuring that it is a positive number between 0 and 100. If it's not output "The number must be between 0 and 100."
 
 ## Material:
 1. [Swift website](https://swift.org/)
