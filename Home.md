@@ -15,7 +15,7 @@
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in the following way:
     * name of animal --> latin name of the animal
-5. Create dictionary containing keys as integers, and values representing the amount of the integers. Output the sum of odd and even numbers
+5. Create dictionary containing keys and values as integers. Output the sum of odd keys values and even keys values.
 
 ## Material:
 1. [Swift website](https://swift.org/)
