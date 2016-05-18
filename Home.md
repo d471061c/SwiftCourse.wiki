@@ -1,4 +1,4 @@
-# Welcome to the Swift Popup-Course!
+# Welcome!
 
 ### Submit answers via email to (abcbelmo@cs.helsinki.fi)
 
