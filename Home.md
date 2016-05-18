@@ -10,12 +10,12 @@
 5. Create variable called lunch. If it's 'pizza' output 'Woah! Amazing!' if it's "burger" output "So tasty! Yummy!" and if happens to be something else output "I'm not feeling hungry anymore."
 
 ## Wendesday 18.6.2016 - More about variables, For-loop, array and dictionary
-1. Create variable which value will be nil. Then if the value is nil output its value, else output "Value not set"
-2. Use for loop and create [fizzbuzz](https://en.wikipedia.org/wiki/Fizz_buzz) algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 only output "fizz", if it's divideable by 5 only output "buzz", and if it's divideable by both output the value itself.
+1. Create variable which value is nil. Then if the value is nil output its value, else output "Value not set" (without using if statment)
+2. Use for loop and create [fizzbuzz](https://en.wikipedia.org/wiki/Fizz_buzz) algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 output "fizz", if it's divideable by 5 output "buzz", and if it's divideable by both output the value itself.
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in following way:
-	name of animal : latin name of the animal
-5. Create dictionary containg keys as integers, and values representing the amount of the numbers. Output the sum of odd and even numbers
+    * name of animal --> latin name of the animal
+5. Create dictionary containg keys as integers, and values representing the amount of the integers. Output the sum of odd and even numbers
 
 ## Material:
 1. [Swift website](https://swift.org/)
