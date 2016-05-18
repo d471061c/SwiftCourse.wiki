@@ -10,7 +10,7 @@
 5. Create variable called lunch. If it's 'pizza' output 'Woah! Amazing!' if it's "burger" output "So tasty! Yummy!" and if happens to be something else output "I'm not feeling hungry anymore."
 
 ## Wendesday 18.6.2016 - More about variables, For-loop, array and dictionary
-1. Create variable which value is nil. Then if the value is nil output its value, else output "Value not set" (without using if statment)
+1. Create variable which value is nil. Then if the value is nil output "Value not set", else output its value (without using if statment)
 2. Use for loop and code [fizzbuzz](https://en.wikipedia.org/wiki/Fizz_buzz) algorithm. Iterate through numbers from 1 to 20, if the value is divideable by 3 output "fizz", if it's divideable by 5 output "buzz", and if it's divideable by both output the value itself.
 3. Create an array list containing different numbers. Then output the quantity, sum and the average
 4. Create dictionary containing different animals and their latin names and output them in the following way:
