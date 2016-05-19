@@ -17,6 +17,13 @@
     * name of animal --> latin name of the animal
 5. Create dictionary containing keys and values as integers. Output the sum of odd keys values and even keys values.
 
+## Friday 20.5.2016 Functions and pointers
+1. Create function that takes in the radius of a circle and outputs it's Area (Hint: M_PI, by importing either Glibc or Darwin)
+2. Create function that takes in two integers and returns true if the first integer is divideable by the second integer.
+3. Create function that takes in any amount of Integers and returns the sum
+4. Create function that takes in String and reverses it and returns the reversed version
+5. Create function that takes in a String variable and changes it's value to nil
+
 ## Material:
 1. [Swift website](https://swift.org/)
 1. [Install swift on ubuntu](https://www.twilio.com/blog/2015/12/getting-started-with-swift-on-linux.html)
