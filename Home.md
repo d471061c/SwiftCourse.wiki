@@ -33,6 +33,11 @@
 1. [REPL](https://developer.apple.com/swift/blog/?id=18)
 1. [SANDBOX](https://swiftlang.ng.bluemix.net/#/repl)
 
+## Link to powerpoints
+[Lecture 1](https://github.com/d471061c/SwiftCourse/blob/master/Lecture%201.pptx)
+[Lecture 2](https://github.com/d471061c/SwiftCourse/blob/master/Version%202.pptx)
+[Lecture 3](https://github.com/d471061c/SwiftCourse/blob/master/Version%203.pptx)
+
 ## About credits
 The more exercises you do, the more credits you get.
 
