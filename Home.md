@@ -24,6 +24,37 @@
 4. Create function that takes in String and reverses it and returns the reversed version
 5. Create function that takes in a String variable and changes it's value to nil
 
+## Monday 23.5.2016
+1. Create class "Cat":
+	* Give it two variables: Name and age.
+	* Give it a method called "Meow"
+    * Create variable which type is cat and call the Meow method
+
+2. Create class "Item"
+    * Give it two variables: Name and Weight
+    * Give it a method "get_weigth" which returns the weight of the item
+	* Give it another method "get_name" which returns the name of the item
+
+3. Create class "Box"
+   * Give it two variables: 
+       * one which is an array (where you'd like to put the items) 
+       * another variable that measures the size of the box
+   * Give it two methods:
+       * add_item, adds an item to box
+	   * get_weight, returns the weight of the "Box"
+
+4. Create class "Notebook"
+    * Give it two methods:
+        * add_note, which allows you to add note (string) to notebook
+	* view_notes, which will output the notes in the notebook
+			
+5. Create struct "Currency" that has variable "value" (in euros, dollars or pounds, free choice)
+    * Give it following methods
+    * get_euros() return value in euros
+    * get_dollars() returns value in dollars
+    * get_pounds() returns value in pounds
+	 
+
 ## Material:
 1. [Swift website](https://swift.org/)
 1. [Install swift on ubuntu](https://www.twilio.com/blog/2015/12/getting-started-with-swift-on-linux.html)
