@@ -53,7 +53,13 @@
     * get_euros() return value in euros
     * get_dollars() returns value in dollars
     * get_pounds() returns value in pounds
-	 
+	
+## Exercises Wednesday 25.5.2016
+1. Create super class Animal. Add method "make_sound()" to Animal class. Then create subclass that inherits it. Add to subclass some methods (including make_sound()) and variables.
+2. Create class Person with multiple constructors (inits)
+3. Create class Creature then create another class called "dragon". Then make the dragon inherit the class Creature. Add some methods to that dragon!
+4. Create class Food and then create a subclass that has a method called "deliciousness()"
+5. Create class Vechile and then create subclass that inherits it, add some methods and variables to subclass 
 
 ## Material:
 1. [Swift website](https://swift.org/)
