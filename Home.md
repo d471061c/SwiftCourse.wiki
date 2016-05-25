@@ -24,7 +24,7 @@
 4. Create function that takes in String and reverses it and returns the reversed version
 5. Create function that takes in a String variable and changes it's value to nil
 
-## Monday 23.5.2016
+## Monday 23.5.2016 - Classes and structs
 1. Create class "Cat":
 	* Give it two variables: Name and age.
 	* Give it a method called "Meow"
@@ -54,7 +54,7 @@
     * get_dollars() returns value in dollars
     * get_pounds() returns value in pounds
 	
-## Exercises Wednesday 25.5.2016
+## Exercises Wednesday 25.5.2016 - Superclasses and Inheritance
 1. Create super class Animal. Add method "make_sound()" to Animal class. Then create subclass that inherits it. Add to subclass some methods (including make_sound()) and variables.
 2. Create class Person with multiple constructors (inits)
 3. Create class Creature then create another class called "dragon". Then make the dragon inherit the class Creature. Add some methods to that dragon!
