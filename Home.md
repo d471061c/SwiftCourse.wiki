@@ -64,6 +64,16 @@
 4. Create class Food and then create a subclass that has a method called "deliciousness()"
 5. Create class Vechile and then create subclass that inherits it, add some methods and variables to subclass 
 
+## Friday 27.5.2016
+1. Create enum for moods and add method "value" which returns the value of the mood as an integer (the negative mood to negative value and the more positive to positive)
+2. Create enum for opinions (likes, dislikes and so on) and add method "get_value" which returns the value of the like (the likes to positive integer and dislikes to negative integer) as an integer
+3. Create protocol for the [living](https://www.youtube.com/watch?v=giWqEPNLtBo) and create class that adopts this protocol
+4. Create extension for an integer that returns true if the integer is a primenumber
+5. Create extension for string by using subscript which return n:th character of the string:
+     * // Example
+     * var word: String = "google"
+     * print("\(word[0])") // outputs "g"
+
 ## Material:
 1. [Swift website](https://swift.org/)
 1. [Install swift on ubuntu](https://www.twilio.com/blog/2015/12/getting-started-with-swift-on-linux.html)
