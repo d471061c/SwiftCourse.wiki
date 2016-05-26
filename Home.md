@@ -1,5 +1,8 @@
 # Welcome!
 
+
+# Deadline for every exercise is 1.6.2015 23:59
+
 ### Submit answers via email to (abcbelmo@cs.helsinki.fi)
 
 ## Monday 16.6.2016 - variables and if statement, simple arithmetics (Basics of REPL)
