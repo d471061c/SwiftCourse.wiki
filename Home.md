@@ -68,7 +68,7 @@
 1. Create enum for moods and add method "value" which returns the value of the mood as an integer (the negative mood to negative value and the more positive to positive)
 2. Create enum for opinions (likes, dislikes and so on) and add method "get_value" which returns the value of the like (the likes to positive integer and dislikes to negative integer) as an integer
 3. Create protocol for the [living](https://www.youtube.com/watch?v=giWqEPNLtBo) and create class that adopts this protocol
-4. Create extension for an integer that returns true if the integer is a primenumber
+4. Create extension for an integer that returns true if the integer is a [primenumber](https://en.wikipedia.org/wiki/Prime_number)
 5. Create extension for string by using subscript which return n:th character of the string:
      * // Example
      * var word: String = "google"
