@@ -89,6 +89,7 @@
 1. [Friday 20.5.2016](https://github.com/d471061c/SwiftCourse/blob/master/Version%203.pptx)
 1. [Monday 23.5.2016](https://github.com/d471061c/SwiftCourse/blob/master/Version%204.pptx)
 1. [Wednesday 25.5.2016](https://github.com/d471061c/SwiftCourse/blob/master/Version%205.pptx)
+1. [Friday 27.5.2016](https://github.com/d471061c/SwiftCourse/blob/master/Version%206.pptx)
 
 ## About credits
 The more exercises you do, the more credits you get.
