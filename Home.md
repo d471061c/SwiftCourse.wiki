@@ -72,7 +72,7 @@
 5. Create extension for string by using subscript which return n:th character of the string:
      * // Example
      * var word: String = "google"
-     * print("\(word[0])") // outputs "g"
+     * print(word[0]) // outputs "g"
 
 ## Material:
 1. [Swift website](https://swift.org/)
